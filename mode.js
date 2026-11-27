@@ -14,7 +14,7 @@ const toggleTheme = () => {
   // Arrow function to update button + text in body
   const updateButton = () => {
     if (isDark) {
-      icon.className = "fa-sharp-duotone fa-solid fa-brightness-low";
+     icon.className = "fa-solid fa-sun";
       text.textContent = "Light Mode";
       modeStatus.textContent = "THIS IS DARK MODE";
     } else {
