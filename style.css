@@ -22,6 +22,8 @@ button {
   background-color:wheat;
   color: black;
   margin-top: 30px;
+  align-content: right ;
+  align-self: flex-end;
 }
 
 body.dark-mode button {
